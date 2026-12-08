@@ -2,7 +2,7 @@
 window.SITE_DATA = {
   profile: {
     brandShort: "HL",
-    brandName: "HoangLong.dev",
+    brandName: "HoangLong",
     fullName: "Vũ Hoàng Long",
     role: "Sinh viên Năm 4 · Công nghệ Thông tin",
     studentId: "233148201128",
@@ -16,7 +16,7 @@ window.SITE_DATA = {
     facultyLogoImg: "images/dhhp-fit-logo.png",
     universityConfImg: "images/dhhp-icta.jpg",
     hometown: "Kiến Thụy, Hải Phòng",
-    birthday: "15/08/2005",
+    birthday: "23/1/2005",
     email: "vuhoanglong.cntt@example.com",
     phone: "0912 345 678",
     avatar: "images/avatar.svg",
