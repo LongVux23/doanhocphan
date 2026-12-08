@@ -1,4 +1,4 @@
-# Website Giới Thiệu Bản Thân Sinh Viên (5 Trang · HTML5 / CSS3 / JavaScript)
+# Website Giới Thiệu Bản Thân
 
 Đồ án học phần **Thiết kế và Phát triển ứng dụng Web** của sinh viên **Vũ Hoàng Long** (MSV: `233148201128`), cựu học sinh **Trường THPT Nguyễn Huệ** (`2020 – 2023`), hiện là **sinh viên năm 4 ngành Công nghệ Thông tin** tại **Trường Đại học Hải Phòng** (nhập học tháng `09/2023`).
 
