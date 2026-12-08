@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Ảnh minh họa sinh viên Vũ Hoàng Long">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DBEAFE"/>
+      <stop offset="55%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#CCFBF1"/>
+    </linearGradient>
+    <linearGradient id="shirtGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="badgeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="36" fill="url(#bgGrad)"/>
+  <circle cx="332" cy="74" r="46" fill="#93C5FD" opacity="0.32"/>
+  <circle cx="62" cy="316" r="56" fill="#5EEAD4" opacity="0.28"/>
+  <circle cx="200" cy="186" r="118" fill="#FFFFFF" opacity="0.55"/>
+
+  <!-- Shoulders & Shirt -->
+  <path d="M76 382 C76 296 128 264 200 264 C272 264 324 296 324 382 Z" fill="url(#shirtGrad)"/>
+  <!-- Collar -->
+  <path d="M168 266 L200 302 L232 266 L216 254 L184 254 Z" fill="#FFFFFF" opacity="0.92"/>
+  <!-- Neck -->
+  <rect x="176" y="220" width="48" height="48" rx="18" fill="#F6C8A5"/>
+  <!-- Ears -->
+  <circle cx="136" cy="168" r="14" fill="#F0B78E"/>
+  <circle cx="264" cy="168" r="14" fill="#F0B78E"/>
+  <!-- Head -->
+  <rect x="138" y="96" width="124" height="140" rx="58" fill="#FBD3B3"/>
+  <!-- Hair -->
+  <path d="M136 154 C134 94 166 72 204 72 C244 72 268 100 264 154 C252 124 232 114 200 116 C168 118 148 128 136 154 Z" fill="#1E293B"/>
+  <!-- Glasses -->
+  <rect x="154" y="150" width="38" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.35" stroke="#0F172A" stroke-width="4.5"/>
+  <rect x="208" y="150" width="38" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.35" stroke="#0F172A" stroke-width="4.5"/>
+  <line x1="192" y1="163" x2="208" y2="163" stroke="#0F172A" stroke-width="4.5"/>
+  <!-- Eyes -->
+  <circle cx="173" cy="164" r="4.5" fill="#0F172A"/>
+  <circle cx="227" cy="164" r="4.5" fill="#0F172A"/>
+  <!-- Smile -->
+  <path d="M180 198 Q200 214 220 198" fill="none" stroke="#9A3412" stroke-width="4.2" stroke-linecap="round"/>
+
+  <!-- Student Tag -->
+  <rect x="218" y="316" width="84" height="32" rx="10" fill="url(#badgeGrad)"/>
+  <text x="260" y="337" text-anchor="middle" font-family="'Segoe UI', Consolas, sans-serif" font-size="13" font-weight="700" fill="#60A5FA">&lt;/CNTT&gt;</text>
+</svg>
