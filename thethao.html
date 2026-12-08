@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thể Thao &amp; Rèn Luyện | Vũ Hoàng Long</title>
+  <script>(function(){try{if(localStorage.getItem('site-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+  <link rel="stylesheet" href="style/main.css">
+  <link rel="stylesheet" href="style/pages.css">
+</head>
+<body data-page="thethao">
+  <div id="read-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" data-bind="profile.brandShort">HL</span>
+        <span data-bind="profile.brandName">HoangLong.dev</span>
+      </a>
+
+      <nav aria-label="Điều hướng chính">
+        <ul id="primary-nav" class="nav-links">
+          <li><a href="index.html">Giới thiệu</a></li>
+          <li><a href="thpt.html">Trường THPT</a></li>
+          <li><a href="sothich.html">Sở thích</a></li>
+          <li><a href="thethao.html" class="active" aria-current="page">Thể thao</a></li>
+          <li><a href="muctieu-lienhe.html">Mục tiêu &amp; Liên hệ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Chuyển chế độ Sáng/Tối"></button>
+        <button id="nav-toggle" class="icon-btn nav-toggle" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="primary-nav">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Trang chủ</a>
+          <span>/</span>
+          <span>Thể thao &amp; Rèn luyện</span>
+        </div>
+        <span class="badge badge-sport" style="margin-bottom: 10px;">Năng lượng tích cực</span>
+        <h1 class="page-title">Thể Thao &amp; Rèn Luyện Sức Khỏe</h1>
+        <p class="page-lead">
+          Là sinh viên năm 4 CNTT ngồi trước máy tính nhiều, mình duy trì lịch chơi bóng đá cùng anh em Khoa CNTT ĐH Hải Phòng, đánh cầu lông và chạy bộ đều đặn hàng tuần để giữ thể lực dẻo dai và tinh thần tỉnh táo.
+        </p>
+      </div>
+    </section>
+
+    <!-- Sports Tabs Section -->
+    <section class="section reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">3 bộ môn yêu thích</span>
+            <h2 class="section-title">Chi tiết từng môn thể thao</h2>
+          </div>
+          <p class="section-subtitle">Chọn từng tab bên dưới để xem hình ảnh, vai trò, tần suất tập luyện và dấu ấn của mình.</p>
+        </div>
+
+        <div id="sport-tabs" class="sport-tabs" role="tablist" aria-label="Chọn môn thể thao"></div>
+        <div id="sport-detail-panel" class="card"></div>
+      </div>
+    </section>
+
+    <!-- Weekly Schedule Section -->
+    <section class="section section-alt reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Kỷ luật hàng tuần</span>
+            <h2 class="section-title">Lịch tập luyện thể thao</h2>
+          </div>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-pills" role="group" aria-label="Lọc lịch theo môn thể thao">
+            <button type="button" class="pill-btn active" data-schedule-filter="all">Cả tuần (7 ngày)</button>
+            <button type="button" class="pill-btn" data-schedule-filter="bong-da">Bóng đá</button>
+            <button type="button" class="pill-btn" data-schedule-filter="cau-long">Cầu lông</button>
+            <button type="button" class="pill-btn" data-schedule-filter="chay-bo">Chạy bộ</button>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="schedule-table">
+            <thead>
+              <tr>
+                <th>Ngày</th>
+                <th>Môn thể thao</th>
+                <th>Khung giờ</th>
+                <th>Nội dung tập luyện</th>
+                <th>Cường độ</th>
+              </tr>
+            </thead>
+            <tbody id="schedule-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- BMI Calculator Section -->
+    <section class="section reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Tiện ích JavaScript</span>
+            <h2 class="section-title">Tính chỉ số BMI &amp; Gợi ý tập luyện</h2>
+          </div>
+          <p class="section-subtitle">Nhập chiều cao và cân nặng để đánh giá thể trạng nhanh và nhận gợi ý bài tập phù hợp.</p>
+        </div>
+
+        <div class="bmi-grid">
+          <form id="bmi-form" class="card" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="bmi-height">Chiều cao (cm)</label>
+              <input id="bmi-height" class="form-control" type="number" min="100" max="230" step="0.5" value="172" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bmi-weight">Cân nặng (kg)</label>
+              <input id="bmi-weight" class="form-control" type="number" min="25" max="200" step="0.5" value="65" required>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Tính chỉ số BMI</button>
+          </form>
+
+          <div class="card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px;">
+              <div>
+                <span style="font-size:13.5px;color:var(--text-muted);display:block;">Chỉ số BMI của bạn</span>
+                <strong id="bmi-value" style="font-size:36px;line-height:1.1;color:var(--primary);">22.0</strong>
+              </div>
+              <span id="bmi-category" class="badge badge-success">Bình thường (Cân đối)</span>
+            </div>
+
+            <div class="bmi-scale" aria-hidden="true">
+              <div class="bmi-bar">
+                <div class="bmi-seg-under"></div>
+                <div class="bmi-seg-normal"></div>
+                <div class="bmi-seg-over"></div>
+                <div class="bmi-seg-obese"></div>
+              </div>
+              <div id="bmi-pointer" class="bmi-pointer" style="left:40%;"></div>
+              <div class="bmi-labels">
+                <span>&lt; 18.5</span>
+                <span>18.5 – 24.9</span>
+                <span>25 – 29.9</span>
+                <span>≥ 30</span>
+              </div>
+            </div>
+
+            <p id="bmi-advice" style="margin:14px 0 0;color:var(--text-muted);font-size:15px;"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-title" data-bind="profile.fullName">Vũ Hoàng Long</div>
+          <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 0;" data-bind="profile.slogan">
+            Học tập chủ động — Rèn luyện bền bỉ — Sáng tạo mỗi ngày
+          </p>
+        </div>
+        <div>
+          <div class="footer-title">Điều hướng 5 trang</div>
+          <ul class="footer-list">
+            <li><a href="index.html">1. Giới thiệu bản thân</a></li>
+            <li><a href="thpt.html">2. Trường THPT đã học</a></li>
+            <li><a href="sothich.html">3. Sở thích cá nhân</a></li>
+            <li><a href="thethao.html">4. Thể thao &amp; Rèn luyện</a></li>
+            <li><a href="muctieu-lienhe.html">5. Mục tiêu &amp; Liên hệ</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Thông tin sinh viên</div>
+          <ul class="footer-list">
+            <li>MSV: <span data-bind="profile.studentId">233148201128</span> · <span data-bind="profile.className">CNTT3-K24</span></li>
+            <li>Email: <span data-bind="profile.email">vuhoanglong.cntt@example.com</span></li>
+            <li>Điện thoại: <span data-bind="profile.phone">0912 345 678</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="footer-year">2026</span> · <span data-bind="profile.fullName">Vũ Hoàng Long</span> · Đồ án Thiết kế &amp; Phát triển ứng dụng Web</span>
+        <span>Trang 4 / 5: Thể thao &amp; Rèn luyện</span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" type="button" aria-label="Lên đầu trang" title="Lên đầu trang">↑</button>
+
+  <script src="javascript/data.js"></script>
+  <script src="javascript/main.js"></script>
+  <script src="javascript/pages.js"></script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sở Thích Cá Nhân | Vũ Hoàng Long</title>
+  <script>(function(){try{if(localStorage.getItem('site-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+  <link rel="stylesheet" href="style/main.css">
+  <link rel="stylesheet" href="style/pages.css">
+</head>
+<body data-page="sothich">
+  <div id="read-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" data-bind="profile.brandShort">HL</span>
+        <span data-bind="profile.brandName">HoangLong.dev</span>
+      </a>
+
+      <nav aria-label="Điều hướng chính">
+        <ul id="primary-nav" class="nav-links">
+          <li><a href="index.html">Giới thiệu</a></li>
+          <li><a href="thpt.html">Trường THPT</a></li>
+          <li><a href="sothich.html" class="active" aria-current="page">Sở thích</a></li>
+          <li><a href="thethao.html">Thể thao</a></li>
+          <li><a href="muctieu-lienhe.html">Mục tiêu &amp; Liên hệ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Chuyển chế độ Sáng/Tối"></button>
+        <button id="nav-toggle" class="icon-btn nav-toggle" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="primary-nav">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Trang chủ</a>
+          <span>/</span>
+          <span>Sở thích cá nhân</span>
+        </div>
+        <span class="badge badge-accent" style="margin-bottom: 10px;">Đam mê &amp; Giải trí</span>
+        <h1 class="page-title">Những Sở Thích Của Mình</h1>
+        <p class="page-lead">
+          Ngoài giờ học chuyên ngành CNTT tại Trường Đại học Hải Phòng, những sở thích về lập trình web, âm nhạc acoustic, đọc sách, nhiếp ảnh Hải Phòng và nghiên cứu AI giúp mình cân bằng cảm xúc và mở rộng góc nhìn sáng tạo.
+        </p>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="filter-pills" role="group" aria-label="Lọc sở thích theo danh mục">
+            <button type="button" class="pill-btn active" data-hobby-cat="all">Tất cả</button>
+            <button type="button" class="pill-btn" data-hobby-cat="cong-nghe">Công nghệ</button>
+            <button type="button" class="pill-btn" data-hobby-cat="am-nhac">Âm nhạc</button>
+            <button type="button" class="pill-btn" data-hobby-cat="doc-sach">Đọc sách</button>
+            <button type="button" class="pill-btn" data-hobby-cat="du-lich">Khám phá</button>
+          </div>
+          <input id="hobby-search" class="search-input" type="search" placeholder="Tìm nhanh sở thích hoặc thẻ..." aria-label="Tìm nhanh sở thích">
+        </div>
+
+        <p id="hobby-count" style="font-size:14px;color:var(--text-muted);margin-bottom:18px;"></p>
+
+        <div id="hobbies-grid" class="grid-3"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Gợi ý cá nhân</span>
+            <h2 class="section-title">Góc đang đọc &amp; nghe gần đây</h2>
+          </div>
+          <p class="section-subtitle">Những đầu sách, giai điệu và nguồn tài liệu đồng hành cùng mình trong năm học cuối.</p>
+        </div>
+
+        <div id="favorites-list" class="grid-3"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal Chi tiết Sở thích -->
+  <div id="hobby-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="hobby-modal-title" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="hobby-modal-title" class="modal-title">Chi tiết sở thích</h2>
+        <button id="hobby-modal-close" class="icon-btn" type="button" aria-label="Đóng chi tiết">✕</button>
+      </div>
+      <div class="modal-body">
+        <img id="hobby-modal-img" src="images/hobby-coding.jpg" alt="Hình minh họa sở thích" style="border-radius:12px;border:1px solid var(--border);margin-bottom:14px;width:100%;max-height:340px;object-fit:cover;">
+        <span id="hobby-modal-cat" class="badge" style="margin-bottom:10px;">Công nghệ</span>
+        <p id="hobby-modal-desc" style="color:var(--text-muted);margin-bottom:14px;"></p>
+        <div id="hobby-modal-tags" class="hobby-tags"></div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-title" data-bind="profile.fullName">Vũ Hoàng Long</div>
+          <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 0;" data-bind="profile.slogan">
+            Học tập chủ động — Rèn luyện bền bỉ — Sáng tạo mỗi ngày
+          </p>
+        </div>
+        <div>
+          <div class="footer-title">Điều hướng 5 trang</div>
+          <ul class="footer-list">
+            <li><a href="index.html">1. Giới thiệu bản thân</a></li>
+            <li><a href="thpt.html">2. Trường THPT đã học</a></li>
+            <li><a href="sothich.html">3. Sở thích cá nhân</a></li>
+            <li><a href="thethao.html">4. Thể thao &amp; Rèn luyện</a></li>
+            <li><a href="muctieu-lienhe.html">5. Mục tiêu &amp; Liên hệ</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Thông tin sinh viên</div>
+          <ul class="footer-list">
+            <li>MSV: <span data-bind="profile.studentId">233148201128</span> · <span data-bind="profile.className">CNTT3-K24</span></li>
+            <li>Email: <span data-bind="profile.email">vuhoanglong.cntt@example.com</span></li>
+            <li>Điện thoại: <span data-bind="profile.phone">0912 345 678</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="footer-year">2026</span> · <span data-bind="profile.fullName">Vũ Hoàng Long</span> · Đồ án Thiết kế &amp; Phát triển ứng dụng Web</span>
+        <span>Trang 3 / 5: Sở thích cá nhân</span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" type="button" aria-label="Lên đầu trang" title="Lên đầu trang">↑</button>
+
+  <script src="javascript/data.js"></script>
+  <script src="javascript/main.js"></script>
+  <script src="javascript/pages.js"></script>
+</body>
+</html>
