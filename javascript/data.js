@@ -30,7 +30,7 @@ window.SITE_DATA = {
     ],
     stats: [
       { value: "Năm 4", label: "Sinh viên CNTT (Nhập học 09/2023)" },
-      { value: "3.52 / 4.0", label: "Điểm trung bình tích lũy hiện tại" },
+      { value: "2.9 / 4.0", label: "Điểm trung bình tích lũy hiện tại" },
       { value: "8+", label: "Đồ án & sản phẩm Web thực hành" },
       { value: "3 môn", label: "Thể thao duy trì đều đặn mỗi tuần" }
     ],
