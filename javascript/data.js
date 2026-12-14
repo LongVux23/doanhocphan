@@ -18,7 +18,7 @@ window.SITE_DATA = {
     hometown: "Kiến Thụy, Hải Phòng",
     birthday: "23/11/2005",
     email: "vuhoanglongkt05@gmail.com",
-    phone: "0912 345 678",
+    phone: "0869109089",
     avatar: "images/avatar.svg",
     slogan: "Học tập chủ động — Rèn luyện bền bỉ — Sáng tạo mỗi ngày",
     introShort:
