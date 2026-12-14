@@ -17,7 +17,7 @@ window.SITE_DATA = {
     universityConfImg: "images/dhhp-icta.jpg",
     hometown: "Kiến Thụy, Hải Phòng",
     birthday: "23/11/2005",
-    email: "vuhoanglong.cntt@example.com",
+    email: "vuhoanglongkt05@gmail.com",
     phone: "0912 345 678",
     avatar: "images/avatar.svg",
     slogan: "Học tập chủ động — Rèn luyện bền bỉ — Sáng tạo mỗi ngày",
